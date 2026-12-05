@@ -1,0 +1,91 @@
+"""Schemas Pydantic v2 para validação de requisições e respostas da API."""
+
+from app.schemas.bible import (
+    CharacterCreate,
+    CharacterRead,
+    CharacterUpdate,
+    EnvironmentCreate,
+    EnvironmentRead,
+    EnvironmentUpdate,
+    VisualReferenceCreate,
+    VisualReferenceRead,
+)
+from app.schemas.generation import (
+    GeneratedAssetRead,
+    GenerationJobRead,
+    PrepareGenerationRequest,
+    ProviderRead,
+)
+from app.schemas.project import (
+    ProjectCreate,
+    ProjectDetailRead,
+    ProjectMemoryApproveRequest,
+    ProjectMemoryRead,
+    ProjectMemoryUpdate,
+    ProjectRead,
+    ProjectUpdate,
+    RevisionHistoryRead,
+)
+from app.schemas.scene import (
+    SceneApprovalRequest,
+    SceneRead,
+    SceneReinterpretRequest,
+    SceneUpdate,
+)
+from app.schemas.script import (
+    AnalysisRunRead,
+    AnalysisStageRead,
+    ScriptAnalyzeRequest,
+    ScriptAnalyzeResponse,
+    ScriptCreate,
+    ScriptRead,
+    ScriptUpdate,
+)
+from app.schemas.system import (
+    AgentInfoRead,
+    DashboardRead,
+    HealthRead,
+    ModelsCatalogRead,
+    SkillInfoRead,
+    SystemStatusRead,
+)
+
+__all__ = [
+    "ProjectCreate",
+    "ProjectUpdate",
+    "ProjectRead",
+    "ProjectDetailRead",
+    "ProjectMemoryRead",
+    "ProjectMemoryUpdate",
+    "ProjectMemoryApproveRequest",
+    "RevisionHistoryRead",
+    "ScriptCreate",
+    "ScriptUpdate",
+    "ScriptRead",
+    "ScriptAnalyzeRequest",
+    "ScriptAnalyzeResponse",
+    "AnalysisStageRead",
+    "AnalysisRunRead",
+    "CharacterCreate",
+    "CharacterUpdate",
+    "CharacterRead",
+    "EnvironmentCreate",
+    "EnvironmentUpdate",
+    "EnvironmentRead",
+    "VisualReferenceCreate",
+    "VisualReferenceRead",
+    "SceneRead",
+    "SceneUpdate",
+    "SceneApprovalRequest",
+    "SceneReinterpretRequest",
+    "ProviderRead",
+    "PrepareGenerationRequest",
+    "GenerationJobRead",
+    "GeneratedAssetRead",
+    "HealthRead",
+    "SystemStatusRead",
+    "ModelsCatalogRead",
+    "DashboardRead",
+    "SkillInfoRead",
+    "AgentInfoRead",
+]

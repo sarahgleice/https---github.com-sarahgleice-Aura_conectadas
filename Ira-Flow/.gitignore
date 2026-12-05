@@ -1,0 +1,41 @@
+# Ambiente e Segredos
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+npm-debug.log*
+pnpm-debug.log*
+
+# Banco de Dados e Storage Local (preservar estrutura via .gitkeep)
+storage/ira_flow.db
+storage/ira_flow.db-shm
+storage/ira_flow.db-wal
+storage/projects/*
+!storage/projects/.gitkeep
+storage/references/*
+!storage/references/.gitkeep
+storage/generated/*
+!storage/generated/.gitkeep
+storage/exports/*
+!storage/exports/.gitkeep
+
+# Sistema Operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
